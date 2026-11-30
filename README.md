@@ -30,6 +30,7 @@ I build and share free tools for car enthusiasts and Android TV users. Most of m
 
 ### 📺 Android TV
 
+- **[BG TV](https://github.com/statist1c/BG-TV)** · Live Bulgarian television for Android TV and Amazon Fire TV Cube (3rd Gen), with free official streams and GitHub updates for stable and pre-release versions.
 - **[ZenoPlay TV](https://github.com/statist1c/ZenoPlay-TV-app-for-Android)** · A native Android TV app for browsing and searching ZenoPlay movies and series, with remote-friendly playback controls and GitHub updates.
 
 ### 🧪 iDrive 7 and 8 experiments
